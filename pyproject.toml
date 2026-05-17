@@ -1,0 +1,11 @@
+[project]
+name = "tokest-cli"
+version = "0.1.0"
+description = "Estimate token counts with pluggable heuristics."
+authors = [{ name = "djavz" }]
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+tokest = "tokest:main"
